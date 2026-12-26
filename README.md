@@ -3,7 +3,7 @@
 ## Project overview
 
 - **Project:** CloudWise
-- **Name:** Yatharth Nandan
+- **Name:** `[Your full name]` (replace this before submission)
 - **University roll number:** 2500320101360
 - **Problem chosen:** Problem 2 - CloudWise
 - **Summary:** CloudWise compares cloud service models, recommends deployment choices, and simulates workload elasticity using fictional ABES rates.
@@ -68,6 +68,7 @@ Open `http://localhost:3000`. `npm run build` creates a production build; `npm s
 | Method and path | Purpose | Request |
 | --- | --- | --- |
 | `GET /health` | Deployment health check; returns status, roll number, problem number, and deployed commit SHA (or `local`) | none |
+| `GET /api/db-test` | Check the MongoDB connection | none |
 | `POST /api/estimate` | Recommendation and monthly cost comparison | JSON below |
 | `POST /api/elasticity` | 24-hour elasticity simulation | `{ "traffic": [/* 24 non-negative numbers */], "instanceCapacity": 100, "hourlyCost": 4 }` |
 | `GET /api/scenarios` | List saved scenarios | none |
@@ -97,7 +98,7 @@ Scenario JSON uses `name`, `users`, `traffic`, `storage`, `dataTransfer`, `needs
 
 - Live demo: `[add deployed Vercel URL]`
 - Health check: `[add deployed Vercel URL]/health`
-- GitHub repository: `[add public repository URL]`
+- GitHub repository: https://github.com/Yatharth1107/Cloudwise-cloud-cost-advisor (create/push still pending)
 - Demo video (2-3 minutes): `[add unlisted YouTube or view-enabled Drive URL]`
 
 ## Declaration
