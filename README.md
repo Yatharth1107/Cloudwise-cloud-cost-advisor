@@ -30,12 +30,7 @@ Instances needed are `max(1, ceil(requests per second / (capacity × 0.70)))`.
 
 ## Technical architecture
 
-```mermaid
-flowchart LR
-    U[Browser] -->|HTTPS| V[Vercel: Next.js UI and API routes\nPaaS]
-    V -->|Mongoose over TLS\nMONGODB_URI| M[MongoDB Atlas database\nDBaaS / PaaS]
-    V --> C[CloudWise calculator and recommendation logic\nserverless functions]
-```
+![CloudWise technical architecture](public/architecture.png)
 
 The frontend and REST API are one Next.js application. Deploy it to Vercel Hobby (PaaS/serverless) so the UI and API routes run together. Saved scenarios use MongoDB through Mongoose; use MongoDB Atlas M0 (DBaaS) for a zero-cost deployment. The app does not need object storage. `MONGODB_URI` must be configured in the deployment environment, never committed to Git.
 
